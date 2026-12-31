@@ -13,4 +13,4 @@ h2 { font-size: 20px; margin: 32px 0 8px; }
 a { color: var(--accent); }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 footer p { margin: 0 0 12px; }
-.shot { display: block; width: 100%; border-radius: 12px; margin: 8px 0; }
+.shot { display: block; width: 100%; height: auto; border-radius: 12px; margin: 8px 0; }
